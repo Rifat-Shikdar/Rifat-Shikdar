@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mdrifatshikdar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rifatshikdar6@gmail.com"><img src="https://img.shields.io/badge/Gmail-C5221F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Rifat-Shikdar/portfolio_web"><img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=Rifat-Shikdar&style=for-the-badge&color=30363d&label=Profile+views" alt="Profile views" />
 </p>
 
