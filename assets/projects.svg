@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="Eight projects orbiting a core that shows 31 repositories">
+<style>
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif}
+.tw{fill:#cfe3ff;animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.pulse{animation:pu 3s ease-in-out infinite;transform-origin:450px 218px}
+@keyframes pu{50%{transform:scale(1.08);opacity:.6}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="pbg" cx=".5" cy=".46" r=".7"><stop offset="0" stop-color="#132036"/><stop offset="1" stop-color="#0a0f18"/></radialGradient>
+<radialGradient id="cgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#58a6ff" stop-opacity=".35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
+<clipPath id="fr"><rect x="0" y="218" width="900" height="470"/></clipPath>
+</defs>
+<rect width="900" height="470" rx="18" fill="url(#pbg)"/>
+<g><circle class="tw" cx="165.5" cy="376.2" r="0.40" style="animation-delay:0.51s"/><circle class="tw" cx="873.6" cy="199.0" r="1.27" style="animation-delay:0.44s"/><circle class="tw" cx="371.0" cy="212.2" r="0.53" style="animation-delay:2.70s"/><circle class="tw" cx="280.0" cy="226.1" r="0.93" style="animation-delay:3.07s"/><circle class="tw" cx="62.4" cy="211.8" r="0.44" style="animation-delay:2.41s"/><circle class="tw" cx="162.9" cy="141.4" r="1.23" style="animation-delay:1.50s"/><circle class="tw" cx="668.1" cy="389.0" r="1.08" style="animation-delay:3.54s"/><circle class="tw" cx="279.6" cy="90.7" r="1.22" style="animation-delay:3.44s"/><circle class="tw" cx="384.5" cy="293.6" r="0.80" style="animation-delay:3.82s"/><circle class="tw" cx="726.9" cy="432.1" r="1.16" style="animation-delay:1.15s"/><circle class="tw" cx="758.7" cy="236.9" r="0.65" style="animation-delay:3.12s"/><circle class="tw" cx="588.8" cy="321.8" r="1.35" style="animation-delay:3.85s"/><circle class="tw" cx="834.9" cy="422.3" r="0.90" style="animation-delay:1.20s"/><circle class="tw" cx="426.7" cy="109.7" r="0.55" style="animation-delay:1.99s"/><circle class="tw" cx="71.0" cy="86.0" r="0.82" style="animation-delay:2.18s"/><circle class="tw" cx="486.6" cy="303.9" r="0.56" style="animation-delay:3.49s"/><circle class="tw" cx="401.2" cy="185.8" r="1.37" style="animation-delay:3.27s"/><circle class="tw" cx="597.4" cy="238.0" r="0.98" style="animation-delay:1.83s"/><circle class="tw" cx="201.9" cy="360.8" r="0.94" style="animation-delay:0.72s"/><circle class="tw" cx="405.7" cy="401.2" r="0.92" style="animation-delay:3.73s"/><circle class="tw" cx="115.5" cy="67.1" r="0.90" style="animation-delay:0.78s"/><circle class="tw" cx="599.3" cy="294.2" r="1.30" style="animation-delay:2.11s"/><circle class="tw" cx="897.4" cy="46.4" r="1.49" style="animation-delay:3.03s"/><circle class="tw" cx="557.5" cy="150.4" r="0.58" style="animation-delay:2.46s"/><circle class="tw" cx="516.2" cy="199.2" r="1.18" style="animation-delay:2.95s"/><circle class="tw" cx="190.1" cy="274.9" r="1.32" style="animation-delay:2.42s"/><circle class="tw" cx="130.4" cy="104.2" r="0.82" style="animation-delay:1.19s"/><circle class="tw" cx="437.7" cy="281.2" r="1.29" style="animation-delay:2.94s"/><circle class="tw" cx="15.0" cy="293.1" r="1.49" style="animation-delay:2.31s"/><circle class="tw" cx="823.3" cy="203.2" r="0.88" style="animation-delay:0.70s"/><circle class="tw" cx="424.2" cy="12.7" r="1.30" style="animation-delay:2.91s"/><circle class="tw" cx="349.5" cy="207.3" r="0.67" style="animation-delay:0.64s"/><circle class="tw" cx="772.1" cy="462.0" r="1.09" style="animation-delay:3.47s"/><circle class="tw" cx="118.9" cy="222.0" r="0.79" style="animation-delay:1.96s"/><circle class="tw" cx="295.0" cy="133.8" r="0.95" style="animation-delay:2.44s"/><circle class="tw" cx="538.8" cy="2.5" r="0.74" style="animation-delay:1.33s"/><circle class="tw" cx="611.0" cy="129.9" r="1.33" style="animation-delay:0.34s"/><circle class="tw" cx="357.0" cy="82.8" r="0.70" style="animation-delay:2.60s"/><circle class="tw" cx="718.0" cy="410.4" r="0.55" style="animation-delay:2.65s"/><circle class="tw" cx="775.2" cy="279.5" r="0.55" style="animation-delay:0.91s"/></g>
+<ellipse cx="450" cy="218" rx="320" ry="128" fill="none" stroke="#2b3a55" stroke-dasharray="3 6"/>
+<g opacity=".45"><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Employee management</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">.NET 8 API + MVC client</text>
+<circle cx="21" cy="62" r="4.5" fill="#178600"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">C#</text></g>
+<animateMotion dur="48s" begin="0s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">OrangeBD</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Laravel API, Nuxt frontend</text>
+<circle cx="21" cy="62" r="4.5" fill="#4F5D95"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">PHP</text></g>
+<animateMotion dur="48s" begin="-6s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Three-tier Web API</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Layered ASP.NET API</text>
+<circle cx="21" cy="62" r="4.5" fill="#178600"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">C#</text></g>
+<animateMotion dur="48s" begin="-12s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Portfolio</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Personal site</text>
+<circle cx="21" cy="62" r="4.5" fill="#41b883"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">Vue</text></g>
+<animateMotion dur="48s" begin="-18s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Student information</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">ASP.NET records app</text>
+<circle cx="21" cy="62" r="4.5" fill="#178600"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">C#</text></g>
+<animateMotion dur="48s" begin="-24s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Authorization demo</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Sign-in and roles</text>
+<circle cx="21" cy="62" r="4.5" fill="#f1e05a"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">JavaScript</text></g>
+<animateMotion dur="48s" begin="-30s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Product and customer</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">ASP.NET manager</text>
+<circle cx="21" cy="62" r="4.5" fill="#f1e05a"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">JavaScript</text></g>
+<animateMotion dur="48s" begin="-36s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">TRP management</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Rating records app</text>
+<circle cx="21" cy="62" r="4.5" fill="#f1e05a"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">JavaScript</text></g>
+<animateMotion dur="48s" begin="-42s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g></g>
+<circle class="pulse" cx="450" cy="218" r="92" fill="url(#cgl)"/>
+<circle cx="450" cy="218" r="58" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/>
+<text x="450" y="224" text-anchor="middle" font-size="32" font-weight="700" fill="#f0f6fc">31</text>
+<text x="450" y="244" text-anchor="middle" font-size="11.5" fill="#8d96a0">repositories</text>
+<g clip-path="url(#fr)"><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Employee management</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">.NET 8 API + MVC client</text>
+<circle cx="21" cy="62" r="4.5" fill="#178600"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">C#</text></g>
+<animateMotion dur="48s" begin="0s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">OrangeBD</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Laravel API, Nuxt frontend</text>
+<circle cx="21" cy="62" r="4.5" fill="#4F5D95"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">PHP</text></g>
+<animateMotion dur="48s" begin="-6s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Three-tier Web API</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Layered ASP.NET API</text>
+<circle cx="21" cy="62" r="4.5" fill="#178600"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">C#</text></g>
+<animateMotion dur="48s" begin="-12s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Portfolio</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Personal site</text>
+<circle cx="21" cy="62" r="4.5" fill="#41b883"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">Vue</text></g>
+<animateMotion dur="48s" begin="-18s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Student information</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">ASP.NET records app</text>
+<circle cx="21" cy="62" r="4.5" fill="#178600"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">C#</text></g>
+<animateMotion dur="48s" begin="-24s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Authorization demo</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Sign-in and roles</text>
+<circle cx="21" cy="62" r="4.5" fill="#f1e05a"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">JavaScript</text></g>
+<animateMotion dur="48s" begin="-30s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">Product and customer</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">ASP.NET manager</text>
+<circle cx="21" cy="62" r="4.5" fill="#f1e05a"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">JavaScript</text></g>
+<animateMotion dur="48s" begin="-36s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g><g><g transform="translate(-105,-38)">
+<rect width="210" height="76" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="16" y="27" font-size="13.5" font-weight="600" fill="#58a6ff">TRP management</text>
+<text x="16" y="47" font-size="12" fill="#8d96a0">Rating records app</text>
+<circle cx="21" cy="62" r="4.5" fill="#f1e05a"/><text x="31" y="66" font-size="11.5" fill="#8d96a0">JavaScript</text></g>
+<animateMotion dur="48s" begin="-42s" repeatCount="indefinite" path="M770,218 A320,128 0 1,1 130,218 A320,128 0 1,1 770,218"/></g></g>
+<text x="450" y="452" text-anchor="middle" font-size="12" fill="#6e7b91">Links to each project are listed below</text>
+</svg>

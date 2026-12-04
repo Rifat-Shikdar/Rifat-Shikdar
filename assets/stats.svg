@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 372" width="900" height="372" role="img" aria-label="GitHub stats: 42 stars, 1047 commits, 37 pull requests, 31 repositories; top languages PHP 34%, JavaScript 22%, C# 18%, Vue 14%, TypeScript 12%; current streak 1 days, longest 6 days">
+<style>
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif}
+.card{animation:up .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes up{from{opacity:0;transform:translateY(30px) skewY(2deg) scale(.96)}to{opacity:1;transform:none}}
+.ring{stroke-dasharray:238.8;stroke-dashoffset:238.8;animation:rg 1.8s .4s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes rg{to{stroke-dashoffset:105.1}}
+.col{animation:grow 1.2s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes grow{from{transform:scaleY(0);opacity:0}to{transform:none;opacity:1}}
+.fl{animation:fl 1.1s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes fl{to{transform:scale(1.12) rotate(-5deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.ring{stroke-dashoffset:105.1}}
+</style>
+<defs><linearGradient id="cg" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#1b2433"/><stop offset="1" stop-color="#121821"/></linearGradient></defs>
+<g class="card"><rect x="2" y="2" width="438" height="254" rx="14" fill="url(#cg)" stroke="#30363d"/>
+<text x="24" y="38" font-size="15" font-weight="600" fill="#58a6ff">Rifat's GitHub stats</text>
+<text x="24" y="82" font-size="14" fill="#c9d1d9">Total stars</text><text x="270" y="82" text-anchor="end" font-size="14.5" font-weight="700" fill="#f0f6fc">42</text><text x="24" y="120" font-size="14" fill="#c9d1d9">Commits (this year)</text><text x="270" y="120" text-anchor="end" font-size="14.5" font-weight="700" fill="#f0f6fc">1,047</text><text x="24" y="158" font-size="14" fill="#c9d1d9">Pull requests</text><text x="270" y="158" text-anchor="end" font-size="14.5" font-weight="700" fill="#f0f6fc">37</text><text x="24" y="196" font-size="14" fill="#c9d1d9">Public repositories</text><text x="270" y="196" text-anchor="end" font-size="14.5" font-weight="700" fill="#f0f6fc">31</text>
+<circle cx="358" cy="138" r="38" fill="none" stroke="#21262d" stroke-width="8"/>
+<circle class="ring" cx="358" cy="138" r="38" fill="none" stroke="#58a6ff" stroke-width="8" stroke-linecap="round" transform="rotate(-90 358 138)"/>
+<text x="358" y="144" text-anchor="middle" font-size="19" font-weight="700" fill="#f0f6fc">56%</text>
+<text x="358" y="200" text-anchor="middle" font-size="11.5" fill="#8d96a0">days active</text></g>
+<g class="card" style="animation-delay:.12s"><rect x="460" y="2" width="438" height="254" rx="14" fill="url(#cg)" stroke="#30363d"/>
+<text x="482" y="38" font-size="15" font-weight="600" fill="#58a6ff">Most used languages</text>
+<g class="col" style="animation-delay:0.30s">
+<path d="M522,230 v-120 h30 v120 z" fill="#4b588e"/>
+<path d="M552,230 v-120 l11,-8 v120 z" fill="#2f3859"/>
+<path d="M522,110 l11,-8 h30 l-11,8 z" fill="#6779c2"/>
+<text x="541" y="94" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e6edf3">34%</text></g>
+<text x="537" y="250" text-anchor="middle" font-size="11.5" fill="#8d96a0">PHP</text><g class="col" style="animation-delay:0.42s">
+<path d="M594,230 v-77.64705882352942 h30 v77.64705882352942 z" fill="#e5d556"/>
+<path d="M624,230 v-77.64705882352942 l11,-8 v77.64705882352942 z" fill="#918636"/>
+<path d="M594,152.35294117647058 l11,-8 h30 l-11,8 z" fill="#ffff75"/>
+<text x="613" y="136.35294117647058" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e6edf3">22%</text></g>
+<text x="609" y="250" text-anchor="middle" font-size="11.5" fill="#8d96a0">JavaScript</text><g class="col" style="animation-delay:0.54s">
+<path d="M666,230 v-63.529411764705884 h30 v63.529411764705884 z" fill="#167f00"/>
+<path d="M696,230 v-63.529411764705884 l11,-8 v63.529411764705884 z" fill="#0e5000"/>
+<path d="M666,166.47058823529412 l11,-8 h30 l-11,8 z" fill="#1eae00"/>
+<text x="685" y="150.47058823529412" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e6edf3">18%</text></g>
+<text x="681" y="250" text-anchor="middle" font-size="11.5" fill="#8d96a0">C#</text><g class="col" style="animation-delay:0.66s">
+<path d="M738,230 v-49.41176470588235 h30 v49.41176470588235 z" fill="#3eaf7c"/>
+<path d="M768,230 v-49.41176470588235 l11,-8 v49.41176470588235 z" fill="#276e4f"/>
+<path d="M738,180.58823529411765 l11,-8 h30 l-11,8 z" fill="#55efaa"/>
+<text x="757" y="164.58823529411765" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e6edf3">14%</text></g>
+<text x="753" y="250" text-anchor="middle" font-size="11.5" fill="#8d96a0">Vue</text><g class="col" style="animation-delay:0.78s">
+<path d="M810,230 v-42.352941176470594 h30 v42.352941176470594 z" fill="#2f72bc"/>
+<path d="M840,230 v-42.352941176470594 l11,-8 v42.352941176470594 z" fill="#1d4877"/>
+<path d="M810,187.6470588235294 l11,-8 h30 l-11,8 z" fill="#409cff"/>
+<text x="829" y="171.6470588235294" text-anchor="middle" font-size="12.5" font-weight="700" fill="#e6edf3">12%</text></g>
+<text x="825" y="250" text-anchor="middle" font-size="11.5" fill="#8d96a0">TypeScript</text></g>
+<g class="card" style="animation-delay:.24s"><rect x="2" y="274" width="896" height="94" rx="14" fill="url(#cg)" stroke="#30363d"/>
+<text x="150" y="318" text-anchor="middle" font-size="28" font-weight="700" fill="#f0f6fc">1,047</text>
+<text x="150" y="346" text-anchor="middle" font-size="12.5" fill="#8d96a0">Total contributions</text>
+<line x1="300" y1="294" x2="300" y2="348" stroke="#30363d"/>
+<g transform="translate(408,295)"><path class="fl" d="M10 0c2 6 8 8 8 15a8 8 0 0 1-16 0c0-4 2-6 4-8 0 3 1 5 3 5 0-5 1-8 1-12z" fill="#f0883e"/></g>
+<text x="466" y="318" text-anchor="middle" font-size="28" font-weight="700" fill="#f0883e">1</text>
+<text x="450" y="346" text-anchor="middle" font-size="12.5" fill="#8d96a0">Current streak (days)</text>
+<line x1="600" y1="294" x2="600" y2="348" stroke="#30363d"/>
+<text x="750" y="318" text-anchor="middle" font-size="28" font-weight="700" fill="#f0f6fc">6</text>
+<text x="750" y="346" text-anchor="middle" font-size="12.5" fill="#8d96a0">Longest streak (days)</text></g>
+</svg>

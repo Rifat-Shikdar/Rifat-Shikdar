@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 425" width="900" height="425" role="img" aria-label="Experience at OrangeBD: intern, trainee, junior software engineer">
+<style>
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif}
+.line{stroke-dasharray:417;stroke-dashoffset:417;animation:dr 1.8s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.job{animation:slidein .9s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:0 50%}
+@keyframes slidein{from{opacity:0;transform:translateX(30px) skewX(-4deg)}to{opacity:1;transform:none}}
+.ping{animation:pg 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pg{from{transform:scale(1);opacity:.9}to{transform:scale(2.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.line{stroke-dashoffset:0}}
+</style>
+<defs><linearGradient id="lg" gradientUnits="userSpaceOnUse" x1="0" y1="30" x2="0" y2="397"><stop offset="0" stop-color="#3fb950"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#d2a8ff"/></linearGradient></defs>
+<line class="line" x1="20" y1="30" x2="20" y2="397" stroke="url(#lg)" stroke-width="2"/>
+<g class="job" style="animation-delay:0.20s"><g transform="translate(52,4)">
+<rect width="844" height="169" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="24" y="36" font-size="16.5" font-weight="600" fill="#f0f6fc">Junior Software Engineer <tspan fill="#8d96a0" font-weight="400">· OrangeBD</tspan></text>
+<text x="820" y="36" text-anchor="end" font-size="13" fill="#8d96a0">Jun 2025 – present</text>
+<text x="24" y="66" font-size="13.8" fill="#aab3bd">Full-stack on live platforms: E-Tizara SaaS e-commerce built solo, backend APIs</text><text x="24" y="87" font-size="13.8" fill="#aab3bd">and frontend modules for civic and government systems, order and warehouse</text><text x="24" y="108" font-size="13.8" fill="#aab3bd">workflows over Laravel REST APIs.</text>
+<g transform="translate(24,125)"><rect width="142" height="28" rx="14" fill="#388bfd" fill-opacity=".1" stroke="#388bfd" stroke-opacity=".35"/><circle cx="15" cy="14" r="3.5" fill="#3fb950"/><text x="25" y="18.5" font-size="12.5" fill="#58a6ff">BSTI e-commerce</text></g><g transform="translate(174,125)"><rect width="192.4" height="28" rx="14" fill="#388bfd" fill-opacity=".1" stroke="#388bfd" stroke-opacity=".35"/><circle cx="15" cy="14" r="3.5" fill="#3fb950"/><text x="25" y="18.5" font-size="12.5" fill="#58a6ff">Nepal Waste Management</text></g><g transform="translate(374.4,125)"><rect width="142" height="28" rx="14" fill="#388bfd" fill-opacity=".1" stroke="#388bfd" stroke-opacity=".35"/><circle cx="15" cy="14" r="3.5" fill="#3fb950"/><text x="25" y="18.5" font-size="12.5" fill="#58a6ff">Sanvees by Tony</text></g><g transform="translate(524.4,125)"><rect width="149.2" height="28" rx="14" fill="#388bfd" fill-opacity=".1" stroke="#388bfd" stroke-opacity=".35"/><circle cx="15" cy="14" r="3.5" fill="#3fb950"/><text x="25" y="18.5" font-size="12.5" fill="#58a6ff">Trace Consulting</text></g></g>
+<circle cx="20" cy="35" r="8" fill="#0d1117" stroke="#3fb950" stroke-width="3"/>
+<circle cx="20" cy="35" r="8" fill="none" stroke="#3fb950" class="ping"/></g><g class="job" style="animation-delay:0.38s"><g transform="translate(52,189)">
+<rect width="844" height="106" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="24" y="36" font-size="16.5" font-weight="600" fill="#f0f6fc">Software Engineering Trainee <tspan fill="#8d96a0" font-weight="400">· OrangeBD</tspan></text>
+<text x="820" y="36" text-anchor="end" font-size="13" fill="#8d96a0">Mar – May 2025</text>
+<text x="24" y="66" font-size="13.8" fill="#aab3bd">Order processing, invoice and status APIs, and shop inspection workflows</text><text x="24" y="87" font-size="13.8" fill="#aab3bd">for the Sanvees e-commerce platform.</text>
+</g>
+<circle cx="20" cy="220" r="8" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+</g><g class="job" style="animation-delay:0.56s"><g transform="translate(52,311)">
+<rect width="844" height="106" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="24" y="36" font-size="16.5" font-weight="600" fill="#f0f6fc">Software Engineer Intern <tspan fill="#8d96a0" font-weight="400">· OrangeBD</tspan></text>
+<text x="820" y="36" text-anchor="end" font-size="13" fill="#8d96a0">Jan – Mar 2025</text>
+<text x="24" y="66" font-size="13.8" fill="#aab3bd">Laravel CRUD, job queues, markdown mail and Excel exports, plus RESTful</text><text x="24" y="87" font-size="13.8" fill="#aab3bd">APIs built with senior developers.</text>
+</g>
+<circle cx="20" cy="342" r="8" fill="#0d1117" stroke="#d2a8ff" stroke-width="3"/>
+</g>
+</svg>
