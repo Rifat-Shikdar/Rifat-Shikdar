@@ -1,0 +1,24 @@
+name: Unpack profile files
+
+on:
+  push:
+    paths: ["github-profile.zip"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip into the repo
+        run: |
+          unzip -o github-profile.zip -x '.github/*'
+          rm github-profile.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add profile README, images and build script"
+          git push
